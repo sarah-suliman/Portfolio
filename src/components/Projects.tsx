@@ -90,7 +90,7 @@ const projects: Project[] = [
     name: "Image Filter Processor",
     subtitle: "Command-Line Image Processing Tool",
     category: "Image Processing",
-    period: "First committed May 2026",
+    period: "January – May 2026",
     repositoryUrl: "https://github.com/sarah-suliman/Image_Filter_Processor",
     description:
       "I built a C++ command-line tool that reads BMP images, applies filters or rotates the image, and saves the result.",
