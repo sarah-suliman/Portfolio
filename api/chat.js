@@ -45,7 +45,7 @@ TECHNICAL SKILLS
 
 CONTACT INFORMATION
 - Email: sarah.suliman.dev@gmail.com
-- Phone: 720-751-3599
+- Phone: 720-772-1670
 - Location: Denver, Colorado
 - LinkedIn: https://www.linkedin.com/in/sarahmsuliman/
 

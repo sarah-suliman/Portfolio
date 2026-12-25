@@ -202,11 +202,11 @@ function Contact() {
               </p>
 
               <a
-                href="tel:+17207513599"
+                href="tel:+17207721670"
                 className="mt-2 block text-sm font-medium transition-colors duration-300 hover:opacity-75"
                 style={{ color: "var(--accent-primary)" }}
               >
-                (720) 751-3599
+                (720) 772-1670
               </a>
             </div>
 

@@ -137,15 +137,8 @@ function Projects() {
             <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[var(--accent-primary)]/5 blur-3xl transition group-hover:bg-[var(--accent-primary)]/15" />
 
             <div className="relative z-10 flex flex-1 flex-col">
-              {/* Project ID */}
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-xs tracking-widest text-[var(--accent-primary)]">
-                  PROJECT {project.id}
-                </span>
-              </div>
-
               {/* Project Information */}
-              <div className="mt-8">
+              <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent-primary)]">
                   {project.category}
                 </p>
@@ -230,7 +223,7 @@ function Projects() {
             {/* Modal Heading */}
             <div className="pr-12">
               <p className="font-mono text-xs tracking-widest text-[var(--accent-primary)]">
-                {selectedProject.id} / PROJECT DETAILS
+                PROJECT DETAILS
               </p>
 
               <h3
