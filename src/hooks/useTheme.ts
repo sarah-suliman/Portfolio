@@ -68,27 +68,12 @@ function useTheme() {
   const resolvedTheme: ResolvedTheme =
     theme === "system" ? systemTheme : theme
 
-  // Keep the page and browser tab in sync with the active theme.
+  // Apply the active theme and save the visitor’s preference.
   useEffect(() => {
     document.documentElement.setAttribute(
       "data-theme",
       resolvedTheme
     )
-
-    const href = `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png?v=3`
-    const currentIcon = document.getElementById("site-favicon")
-    if (currentIcon?.getAttribute("href") !== href) {
-      const favicon = document.createElement("link")
-      favicon.id = "site-favicon"
-      favicon.rel = "icon"
-      favicon.type = "image/png"
-      favicon.href = href
-      if (currentIcon) {
-        currentIcon.replaceWith(favicon)
-      } else {
-        document.head.append(favicon)
-      }
-    }
 
     localStorage.setItem(STORAGE_KEY, theme)
   }, [theme, resolvedTheme])

@@ -2,19 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link id="site-favicon" rel="icon" type="image/png" href="%BASE_URL%favicon-light.png?v=3" />
-    <script>
-      let appearance
-      try {
-        appearance = localStorage.getItem("sarah-portfolio-theme")
-      } catch {}
-      if (appearance !== "light" && appearance !== "dark") {
-        appearance = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
-      }
-      if (appearance === "dark") {
-        document.getElementById("site-favicon").href = "%BASE_URL%favicon-dark.png?v=3"
-      }
-    </script>
+    <link rel="icon" type="image/png" sizes="64x64" href="%BASE_URL%favicon-ss.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio</title>
   </head>
