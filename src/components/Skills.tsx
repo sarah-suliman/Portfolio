@@ -148,11 +148,7 @@ function Skills() {
                 {/* Category Header */}
                 <div className="flex items-center justify-between gap-4">
                   <div>
-                    <p className="font-mono text-xs tracking-widest text-[var(--accent-primary)]">
-                      {group.id}
-                    </p>
-
-                    <h3 className="mt-3 text-xl font-semibold text-[var(--text-primary)]">
+                    <h3 className="text-xl font-semibold text-[var(--text-primary)]">
                       {group.title}
                     </h3>
                   </div>
@@ -205,15 +201,6 @@ function Skills() {
             </button>
           )
         })}
-      </div>
-
-      {/* Closing Note */}
-      <div className="mt-8 rounded-2xl border border-[var(--border-color)] bg-[var(--surface-color)] px-6 py-5">
-        <p className="text-sm leading-7 text-[var(--text-secondary)]">
-          Interested in learning new technologies, exploring different
-          areas of software engineering, and applying technical skills
-          to real-world problems.
-        </p>
       </div>
     </section>
   )

@@ -13,6 +13,20 @@ type ExperienceItem = {
 
 const experiences: ExperienceItem[] = [
   {
+    id: "rocky-mountain-prep",
+    role: "5th Grade Math Teacher",
+    company: "Rocky Mountain Prep Fletcher",
+    location: "Aurora, CO",
+    date: "August 2026 to present",
+    summary:
+      "Teach fifth-grade math and use exit tickets to decide what to reteach and which students need extra practice.",
+    responsibilities: [
+      "Plan daily math lessons with worked examples, guided practice, and independent work.",
+      "Review assessment results to identify common mistakes and plan small-group instruction.",
+      "Explain mathematical reasoning with visual models and guide students in explaining their own solutions.",
+    ],
+  },
+  {
     id: "EXP-001",
     role: "Middle School Mathematics Teacher",
     company: "Omar D. Blair Charter School",
@@ -84,11 +98,7 @@ function Experience() {
                 {/* Card Header */}
                 <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
                   <div>
-                    <p className="font-mono text-xs tracking-widest text-[var(--accent-primary)]">
-                      {experience.id}
-                    </p>
-
-                    <h3 className="mt-3 text-xl font-semibold text-[var(--text-primary)] sm:text-2xl">
+                    <h3 className="text-xl font-semibold text-[var(--text-primary)] sm:text-2xl">
                       {experience.role}
                     </h3>
 

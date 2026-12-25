@@ -43,7 +43,7 @@ const projects: Project[] = [
     name: "Personal Portfolio",
     subtitle: "Responsive Web Application",
     category: "Front-End Development",
-    period: "May – June 2026",
+    period: "May 2026 to present",
     description:
       "I built this site with React and TypeScript to share my projects and experience. I’m currently adding AI-powered search so visitors can ask questions about my work.",
     contributions: [

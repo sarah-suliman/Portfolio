@@ -91,16 +91,6 @@ function Education() {
           <div className="grid gap-6 sm:grid-cols-3">
             <div>
               <p className="text-xs font-medium uppercase tracking-widest text-[var(--text-secondary)]">
-                GPA
-              </p>
-
-              <p className="mt-2 text-sm font-medium text-[var(--text-primary)]">
-                3.27
-              </p>
-            </div>
-
-            <div>
-              <p className="text-xs font-medium uppercase tracking-widest text-[var(--text-secondary)]">
                 Certification
               </p>
 

@@ -24,11 +24,15 @@ PROJECTS
 - A Python project using a Trie-based search approach.
 
 WORK EXPERIENCE
-1. Middle School Mathematics Teacher
+1. 5th Grade Math Teacher
+- Rocky Mountain Prep Fletcher, Aurora, Colorado.
+- August 2026 to present.
+
+2. Middle School Mathematics Teacher
 - Omar D. Blair Charter School, Denver, Colorado.
 - March 2023 to June 2026.
 
-2. Leadership Intern
+3. Leadership Intern
 - Dangers of the Mind, Washington, DC.
 - June 2022 to October 2022.
 
@@ -45,7 +49,6 @@ TECHNICAL SKILLS
 
 CONTACT INFORMATION
 - Email: sarah.suliman.dev@gmail.com
-- Phone: 720-772-1670
 - Location: Denver, Colorado
 - LinkedIn: https://www.linkedin.com/in/sarahmsuliman/
 

@@ -73,12 +73,7 @@ function Resume() {
             <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[var(--accent-primary)]/5 blur-3xl transition group-hover:bg-[var(--accent-primary)]/15" />
 
             <div className="relative z-10 flex flex-1 flex-col">
-              {/* Document ID */}
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-xs tracking-widest text-[var(--accent-primary)]">
-                  {document.id}
-                </span>
-
+              <div className="flex justify-end">
                 <span className="rounded-full border border-[var(--border-color)] px-3 py-1 text-xs text-[var(--text-secondary)]">
                   PDF
                 </span>

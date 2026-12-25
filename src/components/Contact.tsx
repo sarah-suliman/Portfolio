@@ -198,22 +198,6 @@ function Contact() {
 
             <div>
               <p className="text-sm font-medium text-[var(--text-secondary)]">
-                Phone
-              </p>
-
-              <a
-                href="tel:+17207721670"
-                className="mt-2 block text-sm font-medium transition-colors duration-300 hover:opacity-75"
-                style={{ color: "var(--accent-primary)" }}
-              >
-                (720) 772-1670
-              </a>
-            </div>
-
-            <div className="border-t border-[var(--border-color)]" />
-
-            <div>
-              <p className="text-sm font-medium text-[var(--text-secondary)]">
                 Location
               </p>
 
