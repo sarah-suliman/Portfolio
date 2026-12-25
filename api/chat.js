@@ -28,7 +28,7 @@ WORK EXPERIENCE
 - Rocky Mountain Prep Fletcher, Aurora, Colorado.
 - August 2026 to present.
 
-2. Middle School Mathematics Teacher
+2. 7th Grade Math Teacher
 - Omar D. Blair Charter School, Denver, Colorado.
 - March 2023 to June 2026.
 

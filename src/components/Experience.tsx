@@ -28,7 +28,7 @@ const experiences: ExperienceItem[] = [
   },
   {
     id: "EXP-001",
-    role: "Middle School Mathematics Teacher",
+    role: "7th Grade Math Teacher",
     company: "Omar D. Blair Charter School",
     location: "Denver, CO",
     date: "March 2023 — June 2026",
