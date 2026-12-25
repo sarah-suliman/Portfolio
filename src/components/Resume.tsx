@@ -1,6 +1,3 @@
-
-import { useState } from "react"
-
 type DocumentItem = {
   id: string
   title: string
@@ -32,15 +29,6 @@ const documents: DocumentItem[] = [
 ]
 
 function Resume() {
-  const [activeDocument, setActiveDocument] =
-    useState<DocumentItem | null>(null)
-
-  const handleView = (document: DocumentItem) => {
-    setActiveDocument((current) =>
-      current?.id === document.id ? null : document,
-    )
-  }
-
   return (
     <section
       id="resume"
@@ -92,16 +80,14 @@ function Resume() {
 
               {/* Document Actions */}
               <div className="mt-8 flex flex-wrap gap-3 border-t border-[var(--border-color)] pt-6">
-                <button
-                  type="button"
-                  onClick={() => handleView(document)}
-                  aria-expanded={activeDocument?.id === document.id}
+                <a
+                  href={`/${document.fileName}`}
+                  target="_blank"
+                  rel="noopener"
                   className="rounded-full bg-[var(--accent-primary)] px-5 py-3 text-center text-sm font-semibold text-white transition hover:opacity-85"
                 >
-                  {activeDocument?.id === document.id
-                    ? "Close Preview"
-                    : document.viewLabel}
-                </button>
+                  {document.viewLabel}
+                </a>
 
                 <a
                   href={`/${document.fileName}`}
@@ -115,38 +101,6 @@ function Resume() {
           </article>
         ))}
       </div>
-
-      {/* Embedded PDF Preview */}
-      {activeDocument && (
-        <div className="mt-10 overflow-hidden rounded-3xl border border-[var(--border-color)] bg-[var(--surface-color)] shadow-sm">
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--border-color)] p-5 sm:px-7">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-primary)]">
-                Document Preview
-              </p>
-
-              <h3 className="mt-1 text-lg font-semibold text-[var(--text-primary)]">
-                {activeDocument.title}
-              </h3>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setActiveDocument(null)}
-              className="rounded-full border border-[var(--border-color)] px-4 py-2 text-sm font-medium text-[var(--text-secondary)] transition hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
-            >
-              Close Preview
-            </button>
-          </div>
-
-          <iframe
-            key={activeDocument.id}
-            src={`/${activeDocument.fileName}#toolbar=1&navpanes=0&scrollbar=1`}
-            title={`${activeDocument.title} PDF Preview`}
-            className="h-[750px] w-full bg-white sm:h-[900px]"
-          />
-        </div>
-      )}
     </section>
   )
 }
