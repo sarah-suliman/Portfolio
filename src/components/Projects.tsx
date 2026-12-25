@@ -15,6 +15,30 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: "DEV-002",
+    name: "Personal Portfolio",
+    subtitle: "Responsive Web Application",
+    category: "Front-End Development",
+    period: "May 2026 to present",
+    description:
+      "I built this site with React and TypeScript to share my projects and experience. I’m currently adding AI-powered search so visitors can ask questions about my work.",
+    contributions: [
+      "Built reusable React components for the project cards and other sections.",
+      "Sketched the layouts in Figma before building the site.",
+      "Added light and dark themes and designed layouts for different screen sizes.",
+      "Used Git to track changes as I tested and refined the site.",
+    ],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "CSS",
+      "Figma",
+      "Git",
+      "Responsive Design",
+    ],
+  },
+  {
     id: "DEV-001",
     name: "Talent Trail",
     subtitle: "Career Exploration Platform",
@@ -37,30 +61,6 @@ const projects: Project[] = [
       "SQL",
       "Git",
       "Agile",
-    ],
-  },
-  {
-    id: "DEV-002",
-    name: "Personal Portfolio",
-    subtitle: "Responsive Web Application",
-    category: "Front-End Development",
-    period: "May 2026 to present",
-    description:
-      "I built this site with React and TypeScript to share my projects and experience. I’m currently adding AI-powered search so visitors can ask questions about my work.",
-    contributions: [
-      "Built reusable React components for the project cards and other sections.",
-      "Sketched the layouts in Figma before building the site.",
-      "Added light and dark themes and designed layouts for different screen sizes.",
-      "Used Git to track changes as I tested and refined the site.",
-    ],
-    technologies: [
-      "React",
-      "TypeScript",
-      "Vite",
-      "CSS",
-      "Figma",
-      "Git",
-      "Responsive Design",
     ],
   },
   {
@@ -90,6 +90,7 @@ const projects: Project[] = [
     name: "Image Filter Processor",
     subtitle: "Command-Line Image Processing Tool",
     category: "Image Processing",
+    period: "First committed May 2026",
     repositoryUrl: "https://github.com/sarah-suliman/Image_Filter_Processor",
     description:
       "I built a C++ command-line tool that reads BMP images, applies filters or rotates the image, and saves the result.",
