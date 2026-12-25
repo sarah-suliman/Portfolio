@@ -6,7 +6,8 @@ type Project = {
   name: string
   subtitle: string
   category: string
-  period: string
+  period?: string
+  repositoryUrl?: string
   description: string
   contributions: string[]
   technologies: string[]
@@ -83,6 +84,20 @@ const projects: Project[] = [
       "Search",
       "Problem Solving",
     ],
+  },
+  {
+    id: "image-filter-processor",
+    name: "Image Filter Processor",
+    subtitle: "Command-Line Image Processing Tool",
+    category: "Image Processing",
+    repositoryUrl: "https://github.com/sarah-suliman/Image_Filter_Processor",
+    description:
+      "I built a C++ command-line tool that reads BMP images, applies filters or rotates the image, and saves the result.",
+    contributions: [
+      "Read bitmap data from input files and wrote the processed images to disk.",
+      "Implemented rotation and filters by working directly with the image pixels.",
+    ],
+    technologies: ["C++", "BMP", "File I/O", "Image Processing"],
   },
 ]
 
@@ -176,14 +191,16 @@ function Projects() {
 
               {/* Footer */}
               <div className="mt-7 flex items-center justify-between border-t border-[var(--border-color)] pt-5">
-                <span className="text-xs text-[var(--text-secondary)]">
-                  {project.period}
-                </span>
+                {project.period && (
+                  <span className="text-xs text-[var(--text-secondary)]">
+                    {project.period}
+                  </span>
+                )}
 
                 <button
                   type="button"
                   onClick={() => setSelectedProject(project)}
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent-primary)] transition hover:gap-3 hover:opacity-75"
+                  className="ml-auto inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent-primary)] transition hover:gap-3 hover:opacity-75"
                 >
                   Explore Project
                   <span aria-hidden="true">→</span>
@@ -242,9 +259,11 @@ function Projects() {
                   {selectedProject.category}
                 </span>
 
-                <span className="rounded-full border border-[var(--border-color)] px-3 py-1.5 text-xs text-[var(--text-secondary)]">
-                  {selectedProject.period}
-                </span>
+                {selectedProject.period && (
+                  <span className="rounded-full border border-[var(--border-color)] px-3 py-1.5 text-xs text-[var(--text-secondary)]">
+                    {selectedProject.period}
+                  </span>
+                )}
               </div>
             </div>
 
@@ -300,7 +319,15 @@ function Projects() {
             </div>
 
             {/* Modal Footer */}
-            <div className="mt-10 flex justify-end border-t border-[var(--border-color)] pt-6">
+            <div className="mt-10 flex flex-wrap items-center justify-end gap-4 border-t border-[var(--border-color)] pt-6">
+              {selectedProject.repositoryUrl && (
+                <a
+                  href={selectedProject.repositoryUrl}
+                  className="text-sm font-semibold text-[var(--accent-primary)] hover:underline"
+                >
+                  View on GitHub
+                </a>
+              )}
               <button
                 type="button"
                 onClick={() => setSelectedProject(null)}

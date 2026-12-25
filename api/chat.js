@@ -23,6 +23,10 @@ PROJECTS
 3. Beauty Search
 - A Python project using a Trie-based search approach.
 
+4. Image Filter Processor
+- A C++ command-line tool that reads BMP images, rotates them or applies filters, and saves the result.
+- GitHub: https://github.com/sarah-suliman/Image_Filter_Processor
+
 WORK EXPERIENCE
 1. 5th Grade Math Teacher
 - Rocky Mountain Prep Fletcher, Aurora, Colorado.
