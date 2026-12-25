@@ -68,11 +68,17 @@ function useTheme() {
   const resolvedTheme: ResolvedTheme =
     theme === "system" ? systemTheme : theme
 
-  // Apply the theme and save the visitor's preference.
+  // Keep the page and browser tab in sync with the active theme.
   useEffect(() => {
     document.documentElement.setAttribute(
       "data-theme",
       resolvedTheme
+    )
+
+    const favicon = document.getElementById("site-favicon")
+    favicon?.setAttribute(
+      "href",
+      `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png`
     )
 
     localStorage.setItem(STORAGE_KEY, theme)
