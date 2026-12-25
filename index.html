@@ -2,7 +2,21 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link id="site-favicon" rel="icon" type="image/png" sizes="64x64" href="/favicon-light.png" />
+    <script>
+      let appearance
+      try {
+        appearance = localStorage.getItem("sarah-portfolio-theme")
+      } catch {}
+      if (appearance !== "light" && appearance !== "dark") {
+        appearance = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+      }
+      const tabIcon = document.createElement("link")
+      tabIcon.id = "site-favicon"
+      tabIcon.rel = "icon"
+      tabIcon.type = "image/png"
+      tabIcon.href = "%BASE_URL%favicon-" + appearance + ".png?v=2"
+      document.head.append(tabIcon)
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio</title>
   </head>

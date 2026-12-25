@@ -75,11 +75,20 @@ function useTheme() {
       resolvedTheme
     )
 
-    const favicon = document.getElementById("site-favicon")
-    favicon?.setAttribute(
-      "href",
-      `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png`
-    )
+    const href = `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png?v=2`
+    const currentIcon = document.getElementById("site-favicon")
+    if (currentIcon?.getAttribute("href") !== href) {
+      const favicon = document.createElement("link")
+      favicon.id = "site-favicon"
+      favicon.rel = "icon"
+      favicon.type = "image/png"
+      favicon.href = href
+      if (currentIcon) {
+        currentIcon.replaceWith(favicon)
+      } else {
+        document.head.append(favicon)
+      }
+    }
 
     localStorage.setItem(STORAGE_KEY, theme)
   }, [theme, resolvedTheme])
