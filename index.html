@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link id="site-favicon" rel="icon" type="image/png" href="%BASE_URL%favicon-light.png?v=3" />
     <script>
       let appearance
       try {
@@ -10,12 +11,9 @@
       if (appearance !== "light" && appearance !== "dark") {
         appearance = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
       }
-      const tabIcon = document.createElement("link")
-      tabIcon.id = "site-favicon"
-      tabIcon.rel = "icon"
-      tabIcon.type = "image/png"
-      tabIcon.href = "%BASE_URL%favicon-" + appearance + ".png?v=2"
-      document.head.append(tabIcon)
+      if (appearance === "dark") {
+        document.getElementById("site-favicon").href = "%BASE_URL%favicon-dark.png?v=3"
+      }
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio</title>

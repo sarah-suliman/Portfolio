@@ -75,7 +75,7 @@ function useTheme() {
       resolvedTheme
     )
 
-    const href = `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png?v=2`
+    const href = `${import.meta.env.BASE_URL}favicon-${resolvedTheme}.png?v=3`
     const currentIcon = document.getElementById("site-favicon")
     if (currentIcon?.getAttribute("href") !== href) {
       const favicon = document.createElement("link")
